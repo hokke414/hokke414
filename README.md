@@ -24,10 +24,10 @@ I'm a student based in Hokuriku, Japan — interested in communities, product de
 
 | | |
 | :-- | :-- |
-| <img src="https://img.shields.io/badge/-E4405F?style=flat-square&logo=instagram&logoColor=white" height="20" alt="Instagram" /> **[Hokuriku Student Project](https://www.instagram.com/hokuriku_students_pj/)** | A student community connecting people across Hokuriku. |
-| <img src="https://img.shields.io/badge/-000000?style=flat-square&logo=notion&logoColor=white" height="20" alt="Notion" /> **[Notion Campus Leader](https://notion.notion.site/Notion-dff76cf4f6b14bbc9570623a5de5ae0e)** | Official Notion program for students who spread better ways of working. |
-| <img src="https://img.shields.io/badge/-0467DF?style=flat-square&logo=meta&logoColor=white" height="20" alt="Meta" /> **[MR Project of Toyama Univ](https://mrproject-toyama.vercel.app)** | Exploring mixed reality at Toyama University. |
-| <img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlechrome&logoColor=white" height="20" alt="Website" /> **[hokke414.com](https://hokke414.com)** | My personal site. |
+| 🏔️ **[Hokuriku Student Project](https://www.instagram.com/hokuriku_students_pj/)** | A student community connecting people across Hokuriku. |
+| 📝 **[Notion Campus Leader](https://notion.notion.site/Notion-dff76cf4f6b14bbc9570623a5de5ae0e)** | Official Notion program for students who spread better ways of working. |
+| 🥽 **[MR Project of Toyama Univ](https://mrproject-toyama.vercel.app)** | Exploring mixed reality at Toyama University. |
+| 🌐 **[hokke414.com](https://hokke414.com)** | My personal site. |
 
 ### 📊 GitHub
 
