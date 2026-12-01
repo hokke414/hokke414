@@ -24,17 +24,23 @@ I'm a student based in Hokuriku, Japan — interested in communities, product de
 
 | | |
 | :-- | :-- |
-| 🏔️ **[Hokuriku Student Project](https://www.instagram.com/hokuriku_students_pj/)** | A student community connecting people across Hokuriku. |
-| 📝 **[Notion Campus Leader](https://notion.notion.site/Notion-dff76cf4f6b14bbc9570623a5de5ae0e)** | Official Notion program for students who spread better ways of working. |
-| 🥽 **[MR Project of Toyama Univ](https://mrproject-toyama.vercel.app)** | Exploring mixed reality at Toyama University. |
-| 🌐 **[hokke414.com](https://hokke414.com)** | My personal site. |
+| <img src="https://img.shields.io/badge/-E4405F?style=flat-square&logo=instagram&logoColor=white" height="20" alt="Instagram" /> **[Hokuriku Student Project](https://www.instagram.com/hokuriku_students_pj/)** | A student community connecting people across Hokuriku. |
+| <img src="https://img.shields.io/badge/-000000?style=flat-square&logo=notion&logoColor=white" height="20" alt="Notion" /> **[Notion Campus Leader](https://notion.notion.site/Notion-dff76cf4f6b14bbc9570623a5de5ae0e)** | Official Notion program for students who spread better ways of working. |
+| <img src="https://img.shields.io/badge/-0467DF?style=flat-square&logo=meta&logoColor=white" height="20" alt="Meta" /> **[MR Project of Toyama Univ](https://mrproject-toyama.vercel.app)** | Exploring mixed reality at Toyama University. |
+| <img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlechrome&logoColor=white" height="20" alt="Website" /> **[hokke414.com](https://hokke414.com)** | My personal site. |
 
 ### 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hokke414&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hokke414&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" height="165" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hokke414&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hokke414&theme=github" height="175" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hokke414&hide_border=true&theme=github-dark-blue" />
+  <img src="https://streak-stats.demolab.com?user=hokke414&hide_border=true&theme=default" height="175" alt="GitHub streak" />
+</picture>
 
 </div>
 
@@ -44,6 +50,6 @@ I'm a student based in Hokuriku, Japan — interested in communities, product de
 
 <sub>Thanks for stopping by — feel free to reach out.</sub>
 
-<img src="https://komarev.com/ghpvc/?username=hokke414&label=Profile%20views&color=0e75b6&style=flat" alt="hokke414" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=hokke414.hokke414&left_text=Profile%20views&left_color=555555&right_color=0e75b6" alt="Profile views" />
 
 </div>
